@@ -1,4 +1,4 @@
-# AShemaleTube Downloader (Browser Extension)
+# AShemaleTube Video Downloader (Browser Extension)
 
 > Download AShemaleTube videos as MP4 files from the browser with direct quality selection.
 
@@ -12,7 +12,7 @@ AShemaleTube Downloader is a browser extension for users who want a cleaner way 
 
 ## Links
 
-- :rocket: Get it here: [AShemaleTube Downloader](https://serp.ly/ashemaletube-downloader)
+- :rocket: Get it here: [AShemaleTube Downloader](https://serp.ly/ashemaletube-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/ashemaletube-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/ashemaletube-downloader/issues)
@@ -123,7 +123,7 @@ The extension only works on media you can already open and play in your active b
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/ashemaletube-downloader](https://serp.ly/ashemaletube-downloader)
+Start here: [https://serp.ly/ashemaletube-downloader?via=github](https://serp.ly/ashemaletube-downloader?via=github)
 
 ## Installation Instructions
 
