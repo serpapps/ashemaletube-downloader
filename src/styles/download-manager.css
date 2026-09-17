@@ -1,0 +1,10 @@
+/* Basic stylesheet for AShemaleTube Download Manager (non-breaking; inline styles still apply) */
+#ashemaletube-download-manager {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#ashemaletube-download-manager .cancel-download-btn:hover {
+  background-color: #f1f3f5;
+}
+#downloads-container {
+  scrollbar-width: thin;
+}
